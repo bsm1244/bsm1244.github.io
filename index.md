@@ -231,8 +231,8 @@ title: Seungmin Baek
 </div>
 
 <div class="pub-item">
-  <span class="pub-venue">arXiv '25</span>
-  <span class="pub-title">"The New LLM Bottleneck: A Systems Perspective on Latent Attention and Mixture-of-Experts"</span>
+  <span class="pub-venue">arXiv '26</span>
+  <span class="pub-title">"Rethinking LLM Inference Bottlenecks: Insights from Latent Attention and Mixture-of-Experts"</span>
   <div class="pub-authors">Sungmin Yun, Seonyong Park, Hwayong Nam, Younjoo Lee, Gunjun Lee, Kwanhee Kyung, Sangpyo Kim, Nam Sung Kim, Jongmin Kim, Hyungyo Kim, Juhwan Cho, <span class="me">Seungmin Baek</span>, Jung Ho Ahn.</div>
 </div>
 
